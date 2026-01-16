@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Registro</h3>
+
+<form method="POST">
+    <input class="form-control mb-2" name="username" placeholder="Usuario" required>
+    <input class="form-control mb-2" type="password" name="password" placeholder="Contraseña" required>
+    <button class="btn btn-success">Registrarse</button>
+</form>
+
+{% endblock %}

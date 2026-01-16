@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1 class="text-center">
+    Bienvenido a nuestra lista de tareas en la UTVT
+    <br>
+    (Humberto Martinez Aragon)
+</h1>
+
+<p class="text-center text-muted mt-3">
+    Aquí puedes llevar un registro de todas tus tareas y tener una vista general
+    de tus responsabilidades. Puedes usarlo en una institución, empresa o de forma personal.
+</p>
+
+<hr>
+
+<p class="text-center">¿Tienes una cuenta?</p>
+
+<div class="text-center">
+    <a href="/login" class="btn btn-primary me-2">Iniciar sesión</a>
+    <a href="/register" class="btn btn-secondary">Registrarse</a>
+</div>
+
+{% endblock %}

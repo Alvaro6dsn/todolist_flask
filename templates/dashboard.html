@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Mis tareas</h3>
+
+<!-- CREATE -->
+<form method="POST" class="mb-3">
+    <input class="form-control" name="task" placeholder="Nueva tarea" required>
+</form>
+
+<!-- READ -->
+<ul class="list-group">
+    {% for task in tasks %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            {{ task.title }}
+
+            <div>
+                <!-- UPDATE -->
+                <a href="/edit/{{ task.id }}" class="btn btn-sm btn-warning">Editar</a>
+
+                <!-- DELETE -->
+                <a href="/delete/{{ task.id }}" class="btn btn-sm btn-danger"
+                   onclick="return confirm('¿Eliminar tarea?')">
+                    Eliminar
+                </a>
+            </div>
+        </li>
+    {% else %}
+        <li class="list-group-item text-muted">
+            No hay tareas aún
+        </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

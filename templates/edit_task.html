@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Editar tarea</h3>
+
+<form method="POST">
+    <input class="form-control mb-2" name="task" value="{{ task.title }}" required>
+    <button class="btn btn-success">Guardar cambios</button>
+    <a href="/dashboard" class="btn btn-secondary">Cancelar</a>
+</form>
+
+{% endblock %}
